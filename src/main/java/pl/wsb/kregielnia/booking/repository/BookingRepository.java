@@ -7,4 +7,6 @@ import java.util.List;
 
 public interface BookingRepository extends JpaRepository<Booking, Long> {
     List<Booking> findByCustomer_FullName(String fullName);
+
+    List<Booking> findByLane_LaneNumberOrderByStartAtAsc(Integer laneNumber);
 }
